@@ -13,7 +13,7 @@ Remote MCP server, Streamable HTTP, OAuth 2.1. No API keys to copy.
 | Server | `https://mcp.mysiren.ai/mcp` |
 | Registry | `ai.mysiren/siren` |
 | Docs | https://mysiren.ai/docs/mcp |
-| Plans | Plans start at $19 per month. MCP is Pro and up. |
+| Plans | One video is $9.99 once; plans start at $19 a month. MCP and videos are on every plan; credits are the only meter. |
 
 ## Connect
 
@@ -55,7 +55,7 @@ The agent opens a consent page on app.mysiren.ai. Approve once. Posting stays of
 | `studio_automate` | Create a Studio profile; returns generate curl and hook URLs |
 | `studio_schedule` | Render a Studio card and queue a scheduled post |
 
-Posts go through the channels already connected in the Siren dashboard: X, LinkedIn, Instagram, TikTok, YouTube. The agent never sees your platform tokens.
+Posts go through the channels already connected in the Siren dashboard: X, LinkedIn, TikTok and YouTube (Instagram once Meta approves the app). The agent never sees your platform tokens.
 
 ## Example
 
