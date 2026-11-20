@@ -7,8 +7,24 @@
     "url": "https://github.com/Hexahedral-Inc/siren-mcp",
     "source": "github"
   },
-  "homepage": "https://mysiren.ai",
-  "version": "1.1.0",
+  "websiteUrl": "https://mysiren.ai",
+  "icons": [
+    {
+      "src": "https://mysiren.ai/favicon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://mysiren.ai/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "version": "1.1.1",
   "remotes": [
     {
       "type": "streamable-http",
