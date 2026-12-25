@@ -13,7 +13,7 @@ Remote MCP server, Streamable HTTP, OAuth 2.1. No API keys to copy.
 | Server | `https://mcp.mysiren.ai/mcp` |
 | Registry | `ai.mysiren/siren` |
 | Docs | https://mysiren.ai/docs/mcp |
-| Plans | One video is $9.99 once; plans start at $19 a month. MCP and videos are on every plan; credits are the only meter. |
+| Plans | Pay as you go from $5 (20 credits, $0.25/credit); video 15 credits ($3.75), ad creative 3 ($0.75). Optional plans $19/$49/$149. Every feature is open on every plan. |
 
 ## Connect
 
