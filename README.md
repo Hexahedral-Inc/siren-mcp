@@ -3,6 +3,8 @@
 # Siren MCP
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/hexahedral-inc/siren-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/mysiren-ai-mcp-854a624b/badge.svg)](https://www.tensorblock.co/mcp/servers/mysiren-ai-mcp-854a624b)
+
 
 Your agent makes the images, captions, and videos for your brand, then posts them to your socials. You show Siren the brand once. After that you type `post this` in Cursor, Claude, ChatGPT, Codex, or Grok and it goes out.
 
