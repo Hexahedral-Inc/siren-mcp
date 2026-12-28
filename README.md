@@ -4,7 +4,7 @@
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/hexahedral-inc/siren-mcp)
 
-Your agent makes the images, captions, and videos for your brand, then posts them to your socials. You show Siren the brand once. After that you type `post this` in Cursor, Claude, ChatGPT, Codex, or Grok and it goes out.
+Your agent makes on-brand videos, video ads, and ad creatives for your brand, then posts them to your socials. You show Siren the brand once. After that you type `post this` in Cursor, Claude, ChatGPT, Codex, or Grok and it goes out.
 
 Remote MCP server, Streamable HTTP, OAuth 2.1. No API keys to copy.
 
@@ -50,12 +50,12 @@ The agent opens a consent page on app.mysiren.ai. Approve once. Posting stays of
 | `schedule_post` | Queues a finished run for a time in your timezone |
 | `get_brand_dna`, `update_brand_dna` | Read and patch the brand profile |
 | `list_product_screens`, `upload_product_screen`, `update_product_screen`, `delete_product_screen` | Product screenshots Siren can paint into assets |
-| `studio_templates` | The 33 Studio data-card types, families, and body fields |
+| `studio_templates` | Browse Studio data-card types, families, and body fields |
 | `studio_card` | Render a Studio card. Optional live post |
 | `studio_automate` | Create a Studio profile; returns generate curl and hook URLs |
 | `studio_schedule` | Render a Studio card and queue a scheduled post |
 
-Posts go through the channels already connected in the Siren dashboard: X, LinkedIn, TikTok and YouTube (Instagram once Meta approves the app). The agent never sees your platform tokens.
+Posts go through the channels already connected in the Siren dashboard: X, LinkedIn, Instagram (Reels, images, carousels), Facebook Pages (text and photo), TikTok, and YouTube. The agent never sees your platform tokens.
 
 ## Example
 
@@ -63,7 +63,7 @@ Posts go through the channels already connected in the Siren dashboard: X, Linke
 > Post an update about the new export feature. Use the dashboard screenshot.
 ```
 
-The agent calls `clarify_brief`, then `create_campaign`, waits on `get_run`, and calls `post_run`. One image or film, a caption, and the post, on brand every time.
+The agent calls `clarify_brief`, then `create_campaign`, waits on `get_run`, and calls `post_run`. One video or ad creative, posted to your channels, on brand every time.
 
 ## This repo
 
